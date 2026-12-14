@@ -74,7 +74,8 @@
           <form class="contact-form" action="#" method="post">
             <div class="form-group">
               <label for="nama">Nama Lengkap</label>
-              <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+              <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" pattern="[A-Za-z\s]+"
+                title="Nama lengkap hanya boleh berisi huruf" required>
             </div>
             <div class="form-group">
               <label for="email">Email</label>
@@ -124,6 +125,26 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    const namaInput = document.getElementById('nama');
+    const contactForm = document.querySelector('.contact-form');
+
+    namaInput.addEventListener('input', function () {
+      this.value = this.value.replace(/[^a-zA-Z\s]/g, '');
+    });
+
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!/^[a-zA-Z\s]+$/.test(namaInput.value.trim())) {
+        alert('Nama lengkap hanya boleh berisi huruf.');
+        namaInput.focus();
+        return;
+      }
+      alert('Pesan telah terkirim!');
+      contactForm.reset();
+    });
+  </script>
 
 </body>
 
