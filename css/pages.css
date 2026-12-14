@@ -1,0 +1,227 @@
+/* =========================================
+   SMA Negeri Nusantara - Page Specific Styles
+   ========================================= */
+
+/* --- Beranda: Hero Section --- */
+.hero {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  color: var(--white);
+  padding: 84px 0;
+  text-align: center;
+}
+
+.hero-badge {
+  display: inline-block;
+  background-color: rgba(212, 175, 55, 0.18);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  max-width: 760px;
+  margin: 0 auto 16px;
+}
+
+.hero p {
+  font-size: 1.08rem;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 620px;
+  margin: 0 auto 28px;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* --- Beranda: Keunggulan Grid --- */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius);
+  background-color: var(--primary);
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 14px;
+}
+
+/* --- Beranda: Sambutan Kepala Sekolah --- */
+.principal-box {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 32px;
+  align-items: center;
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: var(--shadow);
+}
+
+.principal-avatar {
+  background-color: var(--primary);
+  color: var(--accent);
+  border-radius: var(--radius);
+  padding: 40px 20px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.principal-avatar span {
+  display: block;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 400;
+  margin-top: 6px;
+}
+
+.principal-quote blockquote {
+  font-style: italic;
+  color: var(--text-dark);
+  margin-bottom: 14px;
+  border-left: 4px solid var(--accent);
+  padding-left: 16px;
+}
+
+.principal-quote .author {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* --- Page Header (Profil & Kontak) --- */
+.page-header {
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 48px 0;
+  text-align: center;
+  border-bottom: 4px solid var(--accent);
+}
+
+.page-header h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+/* --- Profil: Visi & Misi --- */
+.vision-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.mission-list li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 10px;
+  color: var(--text-muted);
+}
+
+.mission-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 1.2rem;
+  line-height: 1.2;
+}
+
+/* --- Kontak & PPDB --- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.info-item {
+  margin-bottom: 16px;
+}
+
+.info-item strong {
+  display: block;
+  color: var(--primary);
+  margin-bottom: 2px;
+}
+
+.info-item span {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.ppdb-banner {
+  background-color: var(--primary);
+  color: var(--white);
+  border-radius: var(--radius);
+  padding: 28px;
+  margin-bottom: 36px;
+  border-left: 6px solid var(--accent);
+}
+
+.ppdb-banner h2 {
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.contact-form .form-group {
+  margin-bottom: 16px;
+}
+
+.contact-form label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.85rem;
+  }
+
+  .principal-box,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
